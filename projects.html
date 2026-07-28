@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Ahmed Mghaieth</title>
+  <meta name="description" content="Production projects by Ahmed Mghaieth — AI SaaS, mobile apps on both stores, real-time booking platforms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+<canvas id="neural-bg"></canvas>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="dot"></span>Ahmed<em>Mghaieth</em></a>
+    <button class="nav-toggle">Menu</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="contact.html">Contact</a>
+      <a href="cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="crumb">~/ahmed <b>/ projects</b> — 5 systems deployed</div>
+    <div class="sec-head">
+      <div class="kicker">02 · project registry</div>
+      <h2>Things I've shipped</h2>
+      <p class="sub">Production platforms, published mobile apps, and AI systems — each one designed, built, and deployed end-to-end.</p>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top: 20px;">
+  <div class="wrap">
+    <div class="proj-grid">
+
+      <div class="proj-card featured reveal">
+        <div class="proj-top">
+          <h3><a href="https://ai-builder-frontend-staging.up.railway.app/" target="_blank" rel="noopener">AimeonAI ↗</a> <small><a href="https://ai-builder-frontend-staging.up.railway.app/" target="_blank" rel="noopener">ai-builder-frontend-staging.up.railway.app</a> — AI SaaS Platform · Pre-Live</small></h3>
+          <span class="tag">AI · MULTI-AGENT</span>
+        </div>
+        <p>AI-powered platform for code generation, image/video generation, sandbox execution, and real-time project rendering.</p>
+        <ul>
+          <li>Multi-agent workflows with autonomous debugging pipelines</li>
+          <li>AST-based validation of generated code</li>
+          <li>Sandboxed execution (E2B) with live rendering</li>
+          <li>WebSocket-powered real-time project synchronisation</li>
+        </ul>
+        <div class="stack"><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Socket.io</span><span>LangChain</span><span>Claude API</span><span>OpenAI SDK</span><span>Vercel AI SDK</span></div>
+      </div>
+
+      <div class="proj-card reveal d1">
+        <div class="proj-top">
+          <h3>PADUP <small>Sports Booking Platform · Mobile &amp; Web</small></h3>
+          <span class="tag live">Pre-Live</span>
+        </div>
+        <p>Full production platform for padel sports booking and management, serving end-users and club administrators.</p>
+        <ul>
+          <li>REST APIs with Java Spring Boot (JHipster backend)</li>
+          <li>Reservations, tournaments, payments (Stripe / Konnect)</li>
+          <li>Real-time booking sync via WebSockets + JWT auth</li>
+          <li>Angular admin dashboard for clubs and reporting</li>
+        </ul>
+        <div class="stack"><span>React Native</span><span>TypeScript</span><span>Zustand</span><span>Angular</span><span>Spring Boot</span><span>JHipster</span><span>PostgreSQL</span><span>Firebase</span><span>Socket.io</span><span>JWT</span></div>
+      </div>
+
+      <div class="proj-card reveal d2">
+        <div class="proj-top">
+          <h3>PadeliumMarhaba <small>Mobile App · Play Store &amp; App Store</small></h3>
+          <span class="tag live">PUBLISHED</span>
+        </div>
+        <p>Production mobile app for padel court discovery and booking, published on both stores.</p>
+        <ul>
+          <li>Native Android — Kotlin, Jetpack Compose, MVVM, Clean Architecture</li>
+          <li>Spring Boot REST APIs for availability, bookings, profiles</li>
+          <li>Firebase Firestore with query optimisation for real-time data</li>
+          <li>Play compliance, release management, crash monitoring</li>
+        </ul>
+        <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>Firestore</span><span>Spring Boot</span><span>MVVM</span><span>Room</span></div>
+      </div>
+
+      <div class="proj-card reveal d1">
+        <div class="proj-top">
+          <h3>WomenDrive <small>Real-time Location-Based Mobile App</small></h3>
+          <span class="tag">REALTIME · MAPS</span>
+        </div>
+        <p>React Native application with real-time maps, location tracking, and communication pipelines built on AWS Location Services and WebSockets.</p>
+        <div class="stack"><span>React Native</span><span>Socket.io</span><span>AWS APIs</span><span>Firebase</span></div>
+      </div>
+
+      <div class="proj-card reveal d2">
+        <div class="proj-top">
+          <h3><a href="https://soutenancezm.com" target="_blank" rel="noopener">soutenancezm.com ↗</a> <small>Production Web Platform</small></h3>
+          <span class="tag live">PRODUCTION</span>
+        </div>
+        <p>Full-stack platform for graduation ceremony management — Angular frontend on a Java Spring Boot backend with auth, booking flows, and deployment optimisation.</p>
+        <ul>
+          <li>Responsive modular Angular frontend, optimised prod builds</li>
+          <li>Spring Boot REST backend for data, auth, and business logic</li>
+        </ul>
+        <div class="stack"><span>Angular</span><span>TypeScript</span><span>Spring Boot</span><span>PostgreSQL</span></div>
+      </div>
+
+    </div>
+
+    <div class="cta-row" style="margin-top: 44px; justify-content: center;">
+      <a href="https://github.com/ahmed12112000" target="_blank" class="btn btn-primary">github.com/ahmed12112000 →</a>
+      <a href="contact.html" class="btn btn-ghost">./start_a_project</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div class="status"><span class="blink"></span>ALL SYSTEMS OPERATIONAL</div>
+    <div>© 2026 Ahmed Mghaieth</div>
+    <div><a href="https://github.com/ahmed12112000" target="_blank">github</a> · <a href="https://linkedin.com/in/ahmed-mghaieth-51b381228" target="_blank">linkedin</a></div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=3"></script>
+</body>
+</html>

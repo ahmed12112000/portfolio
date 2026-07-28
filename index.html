@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Mghaieth — Full-Stack & Mobile Engineer</title>
+  <meta name="description" content="Full-Stack & Mobile Engineer — Java Spring Boot, TypeScript, React Native, AI Integration. Production apps on both app stores.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+<canvas id="neural-bg"></canvas>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <button class="nav-toggle">menu</button>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="contact.html">Contact</a>
+      <a href="cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="sys-tag"><span class="blink"></span>SYSTEM ONLINE · AVAILABLE FOR OPPORTUNITIES</div>
+    <h1>Building systems<br>where <span class="grad">code meets AI</span></h1>
+    <div class="type-line">
+      <span class="prompt">~/ahmed $</span> <span id="typed" data-phrases='["Full-Stack Engineer — Java Spring Boot · TypeScript","Mobile Engineer — React Native · Kotlin","AI Integration — LLMs · Multi-agent workflows","Shipping production apps to both app stores"]'></span><span class="cursor"></span>
+    </div>
+    <p class="lede">Full-Stack &amp; Mobile Engineer with <strong>3+ years</strong> delivering production-grade web and mobile applications — from <strong>Spring Boot APIs</strong> and real-time systems to <strong>React Native apps</strong> and <strong>AI-integrated workflows</strong>.</p>
+    <div class="cta-row">
+      <a href="projects.html" class="btn btn-primary">view projects →</a>
+      <a href="contact.html" class="btn btn-ghost">./contact_me</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="num" data-count="3" data-suffix="+">0</div><div class="lbl">YEARS EXPERIENCE</div></div>
+      <div class="stat"><div class="num" data-count="5" data-suffix="+">0</div><div class="lbl">PRODUCTION PROJECTS</div></div>
+      <div class="stat"><div class="num" data-count="2">0</div><div class="lbl">APPS ON STORES</div></div>
+      <div class="stat"><div class="num" data-count="20" data-suffix="+">0</div><div class="lbl">TECHNOLOGIES</div></div>
+    </div>
+  </div>
+  <div class="scroll-hint">▼ SCROLL</div>
+</header>
+
+<!-- SKILLS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">02 · capabilities</div>
+      <h2>Technical arsenal</h2>
+      <p class="sub">Four integrated layers — backend, frontend, mobile, and AI infrastructure — wired into one delivery pipeline.</p>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card reveal d1">
+        <span class="ico">BACKEND</span>
+        <h3>Backend &amp; APIs</h3>
+        <div class="chips"><span class="chip">Java · Spring Boot</span><span class="chip">NestJS · Node.js</span><span class="chip">REST API Design</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">WebSockets</span><span class="chip">JWT · OAuth2</span></div>
+      </div>
+      <div class="skill-card reveal d2">
+        <span class="ico">FRONTEND</span>
+        <h3>Frontend</h3>
+        <div class="chips"><span class="chip">TypeScript</span><span class="chip">Angular</span><span class="chip">Next.js · React</span><span class="chip">Tailwind CSS</span><span class="chip">Zustand · Redux</span><span class="chip">Socket.io</span></div>
+      </div>
+      <div class="skill-card reveal d3">
+        <span class="ico">MOBILE</span>
+        <h3>Mobile</h3>
+        <div class="chips"><span class="chip">React Native · Expo</span><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Firebase SDK</span><span class="chip">MVVM · Clean Arch</span><span class="chip">Room · Retrofit</span></div>
+      </div>
+      <div class="skill-card reveal d4">
+        <span class="ico">AI / INFRA</span>
+        <h3>Infrastructure &amp; AI</h3>
+        <div class="chips"><span class="chip">LLMs (Claude · OpenAI)</span><span class="chip">LangChain</span><span class="chip">n8n Automation</span><span class="chip">E2B Sandbox</span><span class="chip">Docker · Railway</span><span class="chip">Git · Agile/Scrum</span></div>
+      </div>
+    </div>
+
+    <div class="pipeline reveal">
+      <div class="p-node">CLIENT<small>mobile · web</small></div>
+      <div class="p-link"></div>
+      <div class="p-node">API GATEWAY<small>spring boot</small></div>
+      <div class="p-link"></div>
+      <div class="p-node">AI LAYER<small>llm agents</small></div>
+      <div class="p-link"></div>
+      <div class="p-node">REALTIME<small>ws · redis</small></div>
+      <div class="p-link"></div>
+      <div class="p-node">DATA<small>postgres</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">03 · featured work</div>
+      <h2>Selected systems</h2>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card featured reveal">
+        <div class="proj-top">
+          <h3><a href="https://ai-builder-frontend-staging.up.railway.app/" target="_blank" rel="noopener">AimeonAI ↗</a> <small>AI SaaS Platform</small></h3>
+          <span class="tag">AI · MULTI-AGENT</span>
+        </div>
+        <p>AI-powered platform for code generation, image/video generation, sandbox execution, and real-time project rendering. Multi-agent workflows, autonomous debugging pipelines, AST-based validation, and WebSocket-powered live sync.</p>
+        <div class="stack"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>LangChain</span><span>Claude API</span><span>OpenAI SDK</span></div>
+      </div>
+      <div class="proj-card reveal d1">
+        <div class="proj-top">
+          <h3>PADUP <small>Sports Booking Platform</small></h3>
+          <span class="tag live">PRODUCTION</span>
+        </div>
+        <p>Full production platform for padel booking — React Native app with real-time reservations, tournaments and payments, plus an Angular admin dashboard on a Spring Boot API.</p>
+        <div class="stack"><span>React Native</span><span>Angular</span><span>Spring Boot</span><span>PostgreSQL</span><span>Socket.io</span></div>
+      </div>
+      <div class="proj-card reveal d2">
+        <div class="proj-top">
+          <h3>PadeliumMarhaba <small>Play Store &amp; App Store</small></h3>
+          <span class="tag live">PUBLISHED</span>
+        </div>
+        <p>Native Android app in Kotlin + Jetpack Compose for padel court discovery and booking, live on both stores with Firebase and a Spring Boot backend.</p>
+        <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>Firebase</span><span>Spring Boot</span><span>MVVM</span></div>
+      </div>
+    </div>
+    <div class="cta-row" style="margin-top: 36px; justify-content: center;">
+      <a href="projects.html" class="btn btn-ghost">all projects →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TERMINAL -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">04 · runtime check</div>
+      <h2>whoami</h2>
+    </div>
+    <div class="terminal reveal">
+      <div class="term-bar"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="title">ahmed@portfolio: ~</span></div>
+      <div class="term-body" id="term-lines" data-lines='[
+        {"html": "<span class=\"p\">$</span> <span class=\"cmd\">ahmed --status</span>", "delay": 500},
+        {"html": "<span class=\"out\">→ role: Full-Stack &amp; Mobile Engineer</span>", "delay": 300},
+        {"html": "<span class=\"out\">→ location: Monastir, Tunisia · remote-ready</span>", "delay": 300},
+        {"html": "<span class=\"out\">→ current: Mobile Developer @ SPOFUN</span>", "delay": 450},
+        {"html": "<span class=\"p\">$</span> <span class=\"cmd\">ahmed --targets</span>", "delay": 350},
+        {"html": "<span class=\"out\">→ Full-Stack (Spring Boot / TS) · Mobile · React Native · SaaS Product</span>", "delay": 400},
+        {"html": "<span class=\"ok\">✓ available_for_hire = true</span>", "delay": 300}
+      ]'></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div class="status"><span class="blink"></span>ALL SYSTEMS OPERATIONAL</div>
+    <div>© 2026 Ahmed Mghaieth · built with brown, black &amp; caffeine</div>
+    <div><a href="https://github.com/ahmed12112000" target="_blank">github</a> · <a href="https://linkedin.com/in/ahmed-mghaieth-51b381228" target="_blank">linkedin</a></div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=3"></script>
+</body>
+</html>
